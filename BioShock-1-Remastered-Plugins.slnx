@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="dxgi/dxgi.vcxproj" Id="175ec99a-af3d-4c51-898e-75249b94c5a8" />
-  <Project Path="version/version.vcxproj" Id="acc51587-a01c-4bf2-90c9-68b117b3dd9d" />
-</Solution>

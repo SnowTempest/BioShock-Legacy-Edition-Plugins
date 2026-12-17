@@ -1,4 +1,4 @@
-<img src="assets/BioshockHDStartup.png" alt="BioShock: Legacy Edition" width="700"/>
+<img src="assets/BioShockLegacyEdition.png" alt="BioShock: Legacy Edition" width="700"/>
 
 # 🧊 BioShock: Legacy Edition Plugins
 
